@@ -24,7 +24,7 @@ Meine persönliche Rezepte-Sammlung.
 
 [Vegi-Plow](Usbekistan/plow.md)
 
-[Lagman](Usbekistan/Lagman.md)
+[Lagman](Usbekistan/Lagman.md) :cut_of_meat:
 
 ## Iran :iran:
 
